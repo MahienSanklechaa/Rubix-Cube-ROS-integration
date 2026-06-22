@@ -1,0 +1,6 @@
+msg/CubeState.idl
+msg/CubeState.msg
+srv/SolveCube.idl
+srv/SolveCube.srv
+srv/SolveCube_Request.msg
+srv/SolveCube_Response.msg

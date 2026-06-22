@@ -1,0 +1,7 @@
+{
+  "package_name": "rubiks_ros",
+  "non_idl_tuples": [
+    "/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros:srv/SolveCube.srv",
+    "/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros:msg/CubeState.msg"
+  ]
+}

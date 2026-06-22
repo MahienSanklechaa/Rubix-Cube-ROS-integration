@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from rubiks_ros/srv/SolveCube.srv
+// generated code does not contain a copyright notice
+
+
+module rubiks_ros {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request: The number of random scramble moves, or a specific string of moves")
+    struct SolveCube_Request {
+      int32 shuffle_count;
+
+      string custom_scramble;
+    };
+    @verbatim (language="comment", text=
+      "Response: The sequence of moves to solve it, and how long it took")
+    struct SolveCube_Response {
+      sequence<string> solution_moves;
+
+      double solve_time_ms;
+    };
+  };
+};

@@ -1,0 +1,302 @@
+[0.015s] Invoking command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros -- -j12 -l12
+[0.059s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_generator_c[0m
+[0.070s] [  2%] Built target rubiks_ros__cpp
+[0.070s] [  4%] Built target rubiks_ros__rs
+[0.072s] [ 12%] Built target rubiks_ros__rosidl_generator_c
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_cpp[0m
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_cpp[0m
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_cpp[0m
+[0.083s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_c[0m
+[0.083s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_c[0m
+[0.084s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_c[0m
+[0.085s] [ 12%] Built target ament_cmake_python_copy_rubiks_ros
+[0.097s] [ 24%] Built target rubiks_ros__rosidl_typesupport_introspection_c
+[0.097s] [ 36%] Built target rubiks_ros__rosidl_typesupport_c
+[0.097s] [ 36%] Built target rubiks_ros__rosidl_typesupport_introspection_cpp
+[0.100s] [ 44%] Built target rubiks_ros__rosidl_typesupport_cpp
+[0.102s] [ 58%] Built target rubiks_ros__rosidl_typesupport_fastrtps_cpp
+[0.102s] [ 60%] Built target rubiks_ros__rosidl_typesupport_fastrtps_c
+[0.125s] [ 60%] Built target rubiks_ros
+[0.140s] [35m[1mConsolidate compiler generated dependencies of target solver_node[0m
+[0.149s] [ 62%] Built target rubiks_ros__py
+[0.161s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_generator_py[0m
+[0.171s] [ 64%] [32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o[0m
+[0.178s] [ 70%] Built target rubiks_ros__rosidl_generator_py
+[0.190s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_c__pyext[0m
+[0.190s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.190s] [35m[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_c__pyext[0m
+[0.204s] [ 74%] Built target rubiks_ros__rosidl_typesupport_introspection_c__pyext
+[0.204s] [ 82%] Built target rubiks_ros__rosidl_typesupport_c__pyext
+[0.204s] [ 82%] Built target rubiks_ros__rosidl_typesupport_fastrtps_c__pyext
+[0.355s] running egg_info
+[0.356s] writing rubiks_ros.egg-info/PKG-INFO
+[0.356s] writing dependency_links to rubiks_ros.egg-info/dependency_links.txt
+[0.356s] writing top-level names to rubiks_ros.egg-info/top_level.txt
+[0.358s] reading manifest file 'rubiks_ros.egg-info/SOURCES.txt'
+[0.359s] writing manifest file 'rubiks_ros.egg-info/SOURCES.txt'
+[0.391s] [ 82%] Built target ament_cmake_python_build_rubiks_ros_egg
+[2.666s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:[m[K In member function ‘[01m[Kvoid RubiksSolverNode::handle_solve_request(std::shared_ptr<rubiks_ros::srv::SolveCube_Request_<std::allocator<void> > >, std::shared_ptr<rubiks_ros::srv::SolveCube_Response_<std::allocator<void> > >)[m[K’:
+[2.666s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:153:89:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.666s]   153 |         IDAstarSolver<RubiksCubeBitboard, HashBitboard> idaStarSolver(temp_cube, db_path[01;35m[K)[m[K;
+[2.666s]       |                                                                                         [01;35m[K^[m[K
+[2.666s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.666s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.666s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.666s]       |                         [01;36m[K^~~~~~~~[m[K
+[2.666s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[2.666s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:85:21:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[KIDAstarSolver<T, H>::IDAstarSolver(T, std::string) [with T = RubiksCubeBitboard; H = HashBitboard; std::string = std::__cxx11::basic_string<char>][m[K’
+[2.666s]    85 |     IDAstarSolver([01;36m[KT _rubiksCube[m[K, string fileName) {
+[2.666s]       |                   [01;36m[K~~^~~~~~~~~~~[m[K
+[2.776s] /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of ‘[01m[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard][m[K’:
+[2.776s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:154:47:[m[K   required from here
+[2.777s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:98:11:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.777s]    98 |         T [01;35m[Ksolved_cube[m[K = p.first;
+[2.777s]       |           [01;35m[K^~~~~~~~~~~[m[K
+[2.777s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.777s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.777s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.777s]       |                         [01;36m[K^~~~~~~~[m[K
+[2.777s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[2.777s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:100:11:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.777s]   100 |         T [01;35m[Kcurr_cube[m[K = solved_cube;
+[2.777s]       |           [01;35m[K^~~~~~~~~[m[K
+[2.777s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.777s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.777s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.777s]       |                         [01;36m[K^~~~~~~~[m[K
+[2.894s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[2.894s] /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of ‘[01m[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard][m[K’:
+[2.894s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:92:18:[m[K   required from ‘[01m[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[2.894s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:154:47:[m[K   required from here
+[2.894s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:49:22:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.894s]    49 |         Node start = [01;35m[KNode(rubiksCube, 0, cornerDB.getNumMoves(rubiksCube))[m[K;
+[2.895s]       |                      [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.895s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.895s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.895s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.895s]       |                         [01;36m[K^~~~~~~~[m[K
+[2.895s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[2.895s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:26:16:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[KIDAstarSolver<T, H>::Node::Node(T, int, int) [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[2.895s]    26 |         Node([01;36m[KT _cube[m[K, int _depth, int _estimate) : cube(_cube), depth(_depth), estimate(_estimate) {};
+[2.895s]       |              [01;36m[K~~^~~~~[m[K
+[2.895s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:21:12:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.895s]    21 |     struct [01;35m[KNode[m[K {
+[2.895s]       |            [01;35m[K^~~~[m[K
+[2.895s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.895s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.895s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.896s]       |                         [01;36m[K^~~~~~~~[m[K
+[2.896s] In file included from [01m[K/usr/include/c++/11/bits/stl_algobase.h:64[m[K,
+[2.896s]                  from [01m[K/usr/include/c++/11/memory:63[m[K,
+[2.896s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[2.896s]                  from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:1[m[K:
+[2.896s] [01m[K/usr/include/c++/11/bits/stl_pair.h:314:17:[m[K [01;36m[Knote: [m[Ksynthesized method ‘[01m[Kconstexpr IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node::Node(const IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node&)[m[K’ first required here
+[2.896s]   314 |       constexpr [01;36m[Kpair[m[K(const pair&) = default;    ///< Copy constructor
+[2.896s]       |                 [01;36m[K^~~~[m[K
+[2.989s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[2.989s] /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of ‘[01m[KIDAstarSolver<T, H>::Node::Node(T, int, int) [with T = RubiksCubeBitboard; H = HashBitboard][m[K’:
+[2.989s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:49:22:[m[K   required from ‘[01m[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[2.989s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:92:18:[m[K   required from ‘[01m[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[2.989s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:154:47:[m[K   required from here
+[2.989s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:26:52:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[2.989s]    26 |         Node(T _cube, int _depth, int _estimate) : [01;35m[Kcube(_cube)[m[K, depth(_depth), estimate(_estimate) {};
+[2.989s]       |                                                    [01;35m[K^~~~~~~~~~~[m[K
+[2.989s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[2.989s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[2.989s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[2.989s]       |                         [01;36m[K^~~~~~~~[m[K
+[3.080s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:9[m[K:
+[3.080s] /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of ‘[01m[Kvoid std::push_heap(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>*, std::vector<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>, std::allocator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int> > > >; _Compare = IDAstarSolver<RubiksCubeBitboard, HashBitboard>::compareCube][m[K’:
+[3.080s] [01m[K/usr/include/c++/11/bits/stl_queue.h:651:16:[m[K   required from ‘[01m[Kvoid std::priority_queue<_Tp, _Sequence, _Compare>::push(std::priority_queue<_Tp, _Sequence, _Compare>::value_type&&) [with _Tp = std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>; _Sequence = std::vector<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>, std::allocator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int> > >; _Compare = IDAstarSolver<RubiksCubeBitboard, HashBitboard>::compareCube; std::priority_queue<_Tp, _Sequence, _Compare>::value_type = std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>][m[K’
+[3.080s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:50:16:[m[K   required from ‘[01m[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[3.080s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:92:18:[m[K   required from ‘[01m[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard][m[K’
+[3.080s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:154:47:[m[K   required from here
+[3.080s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:21:12:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[3.080s]    21 |     struct [01;35m[KNode[m[K {
+[3.080s]       |            [01;35m[K^~~~[m[K
+[3.080s] In file included from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8[m[K:
+[3.080s] [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:309:25:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KRubiksCubeBitboard[m[K’ has user-provided ‘[01m[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)[m[K’
+[3.080s]   309 |     RubiksCubeBitboard &[01;36m[Koperator[m[K=(const RubiksCubeBitboard &r1) {
+[3.080s]       |                         [01;36m[K^~~~~~~~[m[K
+[3.080s] In file included from [01m[K/usr/include/c++/11/bits/stl_algobase.h:64[m[K,
+[3.080s]                  from [01m[K/usr/include/c++/11/memory:63[m[K,
+[3.080s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[3.081s]                  from [01m[K/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:1[m[K:
+[3.081s] [01m[K/usr/include/c++/11/bits/stl_pair.h:315:17:[m[K [01;36m[Knote: [m[Ksynthesized method ‘[01m[Kconstexpr IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node::Node(IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node&&)[m[K’ first required here
+[3.081s]   315 |       constexpr [01;36m[Kpair[m[K(pair&&) = default;         ///< Move constructor
+[3.081s]       |                 [01;36m[K^~~~[m[K
+[5.914s] [ 84%] [32m[1mLinking CXX executable solver_node[0m
+[6.203s] [100%] Built target solver_node
+[6.218s] Invoked command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros -- -j12 -l12
+[6.230s] Invoking command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+[6.238s] -- Install configuration: ""
+[6.238s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/rosidl_interfaces/rubiks_ros
+[6.239s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.239s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.239s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/cube_state.h
+[6.239s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.239s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.h
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__struct.h
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__functions.h
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__functions.c
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_generator_c__visibility_control.h
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/solve_cube.h
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.240s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.h
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__struct.h
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__functions.h
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__functions.c
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/library_path.sh
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/library_path.dsv
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_generator_c.so
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.241s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_fastrtps_c.h
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_fastrtps_c.h
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_fastrtps_c.so
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.hpp
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__struct.hpp
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__traits.hpp
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__builder.hpp
+[6.242s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/cube_state.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__traits.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__builder.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__struct.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/solve_cube.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_fastrtps_cpp.hpp
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/dds_fastrtps
+[6.243s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_fastrtps_cpp.hpp
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/dds_fastrtps
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_fastrtps_cpp.so
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_introspection_c.h
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.c
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.244s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_introspection_c.h
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.c
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_introspection_c.so
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_c.so
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.cpp
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_introspection_cpp.hpp
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_introspection_cpp.hpp
+[6.245s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.cpp
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_introspection_cpp.so
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_cpp.so
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/pythonpath.sh
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/pythonpath.dsv
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info
+[6.246s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/top_level.txt
+[6.246s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.246s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.246s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/PKG-INFO
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/librubiks_ros__rosidl_generator_py.so
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_introspection_c.c
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/_cube_state.py
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/__init__.py
+[6.246s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/_cube_state_s.c
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/__init__.py
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_c.c
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/_solve_cube_s.c
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/__init__.py
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/_solve_cube.py
+[6.247s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.278s] Listing '/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros'...
+[6.278s] Listing '/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg'...
+[6.278s] Listing '/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv'...
+[6.284s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.285s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.285s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.285s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_generator_py.so
+[6.285s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/rust_packages/rubiks_ros
+[6.285s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/build.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/lib.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg/rmw.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv/rmw.rs
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/Cargo.toml
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube.idl
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/msg/CubeState.idl
+[6.286s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube.srv
+[6.287s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube_Request.msg
+[6.287s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube_Response.msg
+[6.287s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/msg/CubeState.msg
+[6.287s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/rubiks_ros/solver_node
+[6.290s] -- Set runtime path of "/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/lib/rubiks_ros/solver_node" to ""
+[6.290s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/package_run_dependencies/rubiks_ros
+[6.290s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/parent_prefix_path/rubiks_ros
+[6.290s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/ament_prefix_path.sh
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/ament_prefix_path.dsv
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/path.sh
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/path.dsv
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.bash
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.sh
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.zsh
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.dsv
+[6.291s] -- Installing: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/package.dsv
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/packages/rubiks_ros
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cExport.cmake
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cExport-noconfig.cmake
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cExport.cmake
+[6.291s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cppExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cppExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cppExport.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cppExport-noconfig.cmake
+[6.292s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_pyExport.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_pyExport-noconfig.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_libraries-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_targets-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_rosConfig.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_rosConfig-version.cmake
+[6.293s] -- Up-to-date: /home/mahin-sanklecha/rubiks_ws/install/rubiks_ros/share/rubiks_ros/package.xml
+[6.296s] Invoked command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros

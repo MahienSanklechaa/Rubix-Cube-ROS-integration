@@ -1,0 +1,12 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rubiks_ros/msg/CubeState.msg
+// generated code does not contain a copyright notice
+
+
+module rubiks_ros {
+  module msg {
+    struct CubeState {
+      string cube_state;
+    };
+  };
+};

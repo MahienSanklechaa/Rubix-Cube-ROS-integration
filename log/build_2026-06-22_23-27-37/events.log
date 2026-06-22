@@ -1,0 +1,68 @@
+[0.000000] (-) TimerEvent: {}
+[0.000257] (rubiks_ros) JobQueued: {'identifier': 'rubiks_ros', 'dependencies': OrderedDict()}
+[0.000291] (rubiks_ros) JobStarted: {'identifier': 'rubiks_ros'}
+[0.010503] (rubiks_ros) JobProgress: {'identifier': 'rubiks_ros', 'progress': 'cmake'}
+[0.011065] (rubiks_ros) Command: {'cmd': ['/usr/bin/cmake', '/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros', '-DCMAKE_INSTALL_PREFIX=/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros'], 'cwd': '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', ''), ('GZ_SIM_RESOURCE_PATH', '/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('LANGUAGE', 'en_IN:en'), ('USER', 'mahin-sanklecha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mahin-sanklecha'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/mahin-sanklecha/rubiks_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2464'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/mahin-sanklecha/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mahin-sanklecha'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mahin-sanklecha'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models:/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/mahin-sanklecha/.local/bin:/opt/ros/humble/bin:/home/mahin-sanklecha/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/MahinSanklecha:@/tmp/.ICE-unix/2436,unix/MahinSanklecha:/tmp/.ICE-unix/2436'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7b9c0452_4e23_4138_9d9f_d394d4ec8c2c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.32IAR3'), ('GNOME_TERMINAL_SERVICE', ':1.430'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/mahin-sanklecha/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CONDA_DEFAULT_ENV', ''), ('_CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099113] (-) TimerEvent: {}
+[0.102305] (rubiks_ros) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.165956] (rubiks_ros) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.177078] (rubiks_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199256] (-) TimerEvent: {}
+[0.262322] (rubiks_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.269272] (rubiks_ros) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.269665] (rubiks_ros) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.270276] (rubiks_ros) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.274044] (rubiks_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299407] (-) TimerEvent: {}
+[0.364625] (rubiks_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.371403] (rubiks_ros) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.371695] (rubiks_ros) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.372019] (rubiks_ros) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.377099] (rubiks_ros) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.399587] (-) TimerEvent: {}
+[0.499990] (-) TimerEvent: {}
+[0.524186] (rubiks_ros) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.600117] (-) TimerEvent: {}
+[0.622869] (rubiks_ros) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.677427] (rubiks_ros) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.683617] (rubiks_ros) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.693989] (rubiks_ros) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.700256] (-) TimerEvent: {}
+[0.710122] (rubiks_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.728789] (rubiks_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.783674] (rubiks_ros) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.788698] (rubiks_ros) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.800424] (-) TimerEvent: {}
+[0.900817] (-) TimerEvent: {}
+[0.923864] (rubiks_ros) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.958702] (rubiks_ros) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.000978] (-) TimerEvent: {}
+[1.005508] (rubiks_ros) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.017187] (rubiks_ros) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.093820] (rubiks_ros) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.094274] (rubiks_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.101109] (-) TimerEvent: {}
+[1.178618] (rubiks_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.179826] (rubiks_ros) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.201240] (-) TimerEvent: {}
+[1.238738] (rubiks_ros) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[1.301399] (-) TimerEvent: {}
+[1.380504] (rubiks_ros) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.383718] (rubiks_ros) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:17 (add_executable):\n'}
+[1.383963] (rubiks_ros) StderrLine: {'line': b'  Cannot find source file:\n'}
+[1.384077] (rubiks_ros) StderrLine: {'line': b'\n'}
+[1.384202] (rubiks_ros) StderrLine: {'line': b'    src/PatternDatabases/math.cpp\n'}
+[1.384315] (rubiks_ros) StderrLine: {'line': b'\n'}
+[1.384413] (rubiks_ros) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h\n'}
+[1.384512] (rubiks_ros) StderrLine: {'line': b'  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc\n'}
+[1.384617] (rubiks_ros) StderrLine: {'line': b'\n'}
+[1.384842] (rubiks_ros) StderrLine: {'line': b'\x1b[0m\n'}
+[1.384948] (rubiks_ros) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:17 (add_executable):\n'}
+[1.385021] (rubiks_ros) StderrLine: {'line': b'  No SOURCES given to target: rubiks_visualizer_node\n'}
+[1.385068] (rubiks_ros) StderrLine: {'line': b'\n'}
+[1.385115] (rubiks_ros) StderrLine: {'line': b'\x1b[0m\n'}
+[1.385172] (rubiks_ros) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[1.394248] (rubiks_ros) CommandEnded: {'returncode': 1}
+[1.401545] (-) TimerEvent: {}
+[1.421065] (rubiks_ros) JobEnded: {'identifier': 'rubiks_ros', 'rc': 1}
+[1.431559] (-) EventReactorShutdown: {}

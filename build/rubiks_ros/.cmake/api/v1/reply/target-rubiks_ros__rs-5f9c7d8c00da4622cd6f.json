@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "rubiks_ros__rs::@beb6172172bb6225d68a",
+	"name" : "rubiks_ros__rs",
+	"paths" : 
+	{
+		"build" : "rubiks_ros__rs",
+		"source" : "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs/CMakeFiles/rubiks_ros__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_rs/rubiks_ros/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

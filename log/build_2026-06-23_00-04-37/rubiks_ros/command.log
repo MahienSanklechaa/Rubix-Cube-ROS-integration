@@ -1,0 +1,4 @@
+Invoking command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros -- -j12 -l12
+Invoked command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros -- -j12 -l12
+Invoking command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+Invoked command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros

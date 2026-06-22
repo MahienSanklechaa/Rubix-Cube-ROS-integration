@@ -1,0 +1,21 @@
+{
+  "package_name": "rubiks_ros",
+  "output_dir": "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_typesupport_introspection_cpp/rubiks_ros",
+  "template_dir": "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource",
+  "idl_tuples": [
+    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:srv/SolveCube.idl",
+    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:msg/CubeState.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/lib/rosidl_typesupport_introspection_cpp/rosidl_typesupport_introspection_cpp",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_typesupport_introspection_cpp/__init__.py",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/idl__rosidl_typesupport_introspection_cpp.hpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/msg__rosidl_typesupport_introspection_cpp.hpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/srv__rosidl_typesupport_introspection_cpp.hpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_cpp/resource/srv__type_support.cpp.em",
+    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/srv/SolveCube.idl",
+    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/msg/CubeState.idl"
+  ]
+}

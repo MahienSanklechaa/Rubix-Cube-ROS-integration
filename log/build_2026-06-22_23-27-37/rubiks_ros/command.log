@@ -1,0 +1,2 @@
+Invoking command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros -DCMAKE_INSTALL_PREFIX=/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros
+Invoked command in '/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros -DCMAKE_INSTALL_PREFIX=/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros
