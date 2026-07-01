@@ -1,0 +1,393 @@
+[0.000000] (-) TimerEvent: {}
+[0.000204] (rubiks_ros) JobQueued: {'identifier': 'rubiks_ros', 'dependencies': OrderedDict()}
+[0.000234] (rubiks_ros) JobStarted: {'identifier': 'rubiks_ros'}
+[0.008927] (rubiks_ros) JobProgress: {'identifier': 'rubiks_ros', 'progress': 'cmake'}
+[0.010295] (rubiks_ros) JobProgress: {'identifier': 'rubiks_ros', 'progress': 'build'}
+[0.010506] (rubiks_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros', '--', '-j12', '-l12'], 'cwd': '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(base)'), ('GZ_SIM_RESOURCE_PATH', '/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('LANGUAGE', 'en_IN:en'), ('USER', 'mahin-sanklecha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mahin-sanklecha'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2417'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=144b97096a211b61240b7fb26a43dd82'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/mahin-sanklecha/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mahin-sanklecha'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mahin-sanklecha'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models:/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/mahin-sanklecha/.local/bin:/opt/ros/humble/bin:/home/mahin-sanklecha/miniconda3/bin:/home/mahin-sanklecha/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/MahinSanklecha:@/tmp/.ICE-unix/2417,unix/MahinSanklecha:/tmp/.ICE-unix/2417'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3b061462_cc41_420f_b48d_a65f19c5fdf7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.AB9RR3'), ('GNOME_TERMINAL_SERVICE', ':1.265'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/mahin-sanklecha/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CONDA_DEFAULT_ENV', 'base'), ('_CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=144b97096a211b61240b7fb26a43dd82'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/mahin-sanklecha/miniconda3'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099074] (-) TimerEvent: {}
+[0.120483] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_generator_c\x1b[0m\n'}
+[0.131933] (rubiks_ros) StdoutLine: {'line': b'[  4%] Built target rubiks_ros__cpp\n'}
+[0.132220] (rubiks_ros) StdoutLine: {'line': b'[  4%] Built target rubiks_ros__rs\n'}
+[0.136236] (rubiks_ros) StdoutLine: {'line': b'[ 12%] Built target rubiks_ros__rosidl_generator_c\n'}
+[0.145975] (rubiks_ros) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_rubiks_ros\n'}
+[0.146198] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.146288] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.146467] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.152236] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.152433] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.152585] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_c\x1b[0m\n'}
+[0.162579] (rubiks_ros) StdoutLine: {'line': b'[ 28%] Built target rubiks_ros__rosidl_typesupport_cpp\n'}
+[0.162827] (rubiks_ros) StdoutLine: {'line': b'[ 28%] Built target rubiks_ros__rosidl_typesupport_introspection_cpp\n'}
+[0.165603] (rubiks_ros) StdoutLine: {'line': b'[ 52%] Built target rubiks_ros__rosidl_typesupport_fastrtps_cpp\n'}
+[0.165808] (rubiks_ros) StdoutLine: {'line': b'[ 52%] Built target rubiks_ros__rosidl_typesupport_c\n'}
+[0.165888] (rubiks_ros) StdoutLine: {'line': b'[ 52%] Built target rubiks_ros__rosidl_typesupport_introspection_c\n'}
+[0.169750] (rubiks_ros) StdoutLine: {'line': b'[ 60%] Built target rubiks_ros__rosidl_typesupport_fastrtps_c\n'}
+[0.192953] (rubiks_ros) StdoutLine: {'line': b'[ 60%] Built target rubiks_ros\n'}
+[0.199185] (-) TimerEvent: {}
+[0.208691] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target solver_node\x1b[0m\n'}
+[0.217469] (rubiks_ros) StdoutLine: {'line': b'[ 62%] Built target rubiks_ros__py\n'}
+[0.231519] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_generator_py\x1b[0m\n'}
+[0.246807] (rubiks_ros) StdoutLine: {'line': b'[ 68%] Built target rubiks_ros__rosidl_generator_py\n'}
+[0.258528] (rubiks_ros) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o\x1b[0m\n'}
+[0.258951] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.259134] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.259403] (rubiks_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rubiks_ros__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.273651] (rubiks_ros) StdoutLine: {'line': b'[ 78%] Built target rubiks_ros__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.273866] (rubiks_ros) StdoutLine: {'line': b'[ 78%] Built target rubiks_ros__rosidl_typesupport_introspection_c__pyext\n'}
+[0.274026] (rubiks_ros) StdoutLine: {'line': b'[ 82%] Built target rubiks_ros__rosidl_typesupport_c__pyext\n'}
+[0.299324] (-) TimerEvent: {}
+[0.399720] (-) TimerEvent: {}
+[0.428014] (rubiks_ros) StdoutLine: {'line': b'running egg_info\n'}
+[0.428893] (rubiks_ros) StdoutLine: {'line': b'writing rubiks_ros.egg-info/PKG-INFO\n'}
+[0.429217] (rubiks_ros) StdoutLine: {'line': b'writing dependency_links to rubiks_ros.egg-info/dependency_links.txt\n'}
+[0.429513] (rubiks_ros) StdoutLine: {'line': b'writing top-level names to rubiks_ros.egg-info/top_level.txt\n'}
+[0.432951] (rubiks_ros) StdoutLine: {'line': b"reading manifest file 'rubiks_ros.egg-info/SOURCES.txt'\n"}
+[0.433681] (rubiks_ros) StdoutLine: {'line': b"writing manifest file 'rubiks_ros.egg-info/SOURCES.txt'\n"}
+[0.471938] (rubiks_ros) StdoutLine: {'line': b'[ 82%] Built target ament_cmake_python_build_rubiks_ros_egg\n'}
+[0.499844] (-) TimerEvent: {}
+[0.600292] (-) TimerEvent: {}
+[0.700702] (-) TimerEvent: {}
+[0.801112] (-) TimerEvent: {}
+[0.901569] (-) TimerEvent: {}
+[1.001972] (-) TimerEvent: {}
+[1.102375] (-) TimerEvent: {}
+[1.202816] (-) TimerEvent: {}
+[1.303249] (-) TimerEvent: {}
+[1.403618] (-) TimerEvent: {}
+[1.503955] (-) TimerEvent: {}
+[1.604307] (-) TimerEvent: {}
+[1.704673] (-) TimerEvent: {}
+[1.805038] (-) TimerEvent: {}
+[1.905357] (-) TimerEvent: {}
+[2.005716] (-) TimerEvent: {}
+[2.106047] (-) TimerEvent: {}
+[2.206470] (-) TimerEvent: {}
+[2.306878] (-) TimerEvent: {}
+[2.407245] (-) TimerEvent: {}
+[2.507666] (-) TimerEvent: {}
+[2.608075] (-) TimerEvent: {}
+[2.708460] (-) TimerEvent: {}
+[2.808781] (-) TimerEvent: {}
+[2.909146] (-) TimerEvent: {}
+[2.988190] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid RubiksSolverNode::trigger_random_solve(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.988494] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:69:89:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.988566] (rubiks_ros) StderrLine: {'line': b'   69 |         IDAstarSolver<RubiksCubeBitboard, HashBitboard> idaStarSolver(temp_cube, db_path\x1b[01;35m\x1b[K)\x1b[m\x1b[K;\n'}
+[2.988657] (rubiks_ros) StderrLine: {'line': b'      |                                                                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.988783] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[2.988852] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.988906] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[2.988957] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.989008] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[2.989059] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:77:21:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 1 of \xe2\x80\x98\x1b[01m\x1b[KIDAstarSolver<T, H>::IDAstarSolver(T, std::string) [with T = RubiksCubeBitboard; H = HashBitboard; std::string = std::__cxx11::basic_string<char>]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.989121] (rubiks_ros) StderrLine: {'line': b'   77 |     IDAstarSolver(\x1b[01;36m\x1b[KT _rubiksCube\x1b[m\x1b[K, string fileName) {\n'}
+[2.989171] (rubiks_ros) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.000303] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid RubiksSolverNode::handle_solve_request(std::shared_ptr<rubiks_ros::srv::SolveCube_Request_<std::allocator<void> > >, std::shared_ptr<rubiks_ros::srv::SolveCube_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.000609] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:177:89:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.000672] (rubiks_ros) StderrLine: {'line': b'  177 |         IDAstarSolver<RubiksCubeBitboard, HashBitboard> idaStarSolver(temp_cube, db_path\x1b[01;35m\x1b[K)\x1b[m\x1b[K;\n'}
+[3.000725] (rubiks_ros) StderrLine: {'line': b'      |                                                                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.000775] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.000826] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.000878] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.000928] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.000977] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.001027] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:77:21:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 1 of \xe2\x80\x98\x1b[01m\x1b[KIDAstarSolver<T, H>::IDAstarSolver(T, std::string) [with T = RubiksCubeBitboard; H = HashBitboard; std::string = std::__cxx11::basic_string<char>]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.001078] (rubiks_ros) StderrLine: {'line': b'   77 |     IDAstarSolver(\x1b[01;36m\x1b[KT _rubiksCube\x1b[m\x1b[K, string fileName) {\n'}
+[3.001128] (rubiks_ros) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.009291] (-) TimerEvent: {}
+[3.096699] (rubiks_ros) StderrLine: {'line': b'/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.096966] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:70:47:\x1b[m\x1b[K   required from here\n'}
+[3.097032] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:90:11:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.097088] (rubiks_ros) StderrLine: {'line': b'   90 |         T \x1b[01;35m\x1b[Ksolved_cube\x1b[m\x1b[K = p.first;\n'}
+[3.097146] (rubiks_ros) StderrLine: {'line': b'      |           \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.097208] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.097259] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.097317] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.097367] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.097418] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.097485] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:92:11:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.097549] (rubiks_ros) StderrLine: {'line': b'   92 |         T \x1b[01;35m\x1b[Kcurr_cube\x1b[m\x1b[K = solved_cube;\n'}
+[3.097599] (rubiks_ros) StderrLine: {'line': b'      |           \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.097649] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.097701] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.097754] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.097805] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.109488] (-) TimerEvent: {}
+[3.209944] (-) TimerEvent: {}
+[3.215871] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.216019] (rubiks_ros) StderrLine: {'line': b'/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.216081] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:84:18:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.216134] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:70:47:\x1b[m\x1b[K   required from here\n'}
+[3.216186] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:41:22:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.216263] (rubiks_ros) StderrLine: {'line': b'   41 |         Node start = \x1b[01;35m\x1b[KNode(rubiksCube, 0, cornerDB.getNumMoves(rubiksCube))\x1b[m\x1b[K;\n'}
+[3.216314] (rubiks_ros) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.216365] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.216414] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.216491] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.216545] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.216596] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.216647] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:21:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 1 of \xe2\x80\x98\x1b[01m\x1b[KIDAstarSolver<T, H>::Node::Node(T, int, int) [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.216704] (rubiks_ros) StderrLine: {'line': b'   21 |         Node(\x1b[01;36m\x1b[KT _cube\x1b[m\x1b[K, int _depth, int _estimate) : cube(_cube), depth(_depth), estimate(_estimate) {};\n'}
+[3.216784] (rubiks_ros) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~^~~~~\x1b[m\x1b[K\n'}
+[3.217374] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:16:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.217574] (rubiks_ros) StderrLine: {'line': b'   16 |     struct \x1b[01;35m\x1b[KNode\x1b[m\x1b[K {\n'}
+[3.217656] (rubiks_ros) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.217726] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.217799] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.217902] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.217976] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.218048] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:64\x1b[m\x1b[K,\n'}
+[3.218119] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[3.218201] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[3.218274] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:1\x1b[m\x1b[K:\n'}
+[3.218350] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:314:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksynthesized method \xe2\x80\x98\x1b[01m\x1b[Kconstexpr IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node::Node(const IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node&)\x1b[m\x1b[K\xe2\x80\x99 first required here\n'}
+[3.218427] (rubiks_ros) StderrLine: {'line': b'  314 |       constexpr \x1b[01;36m\x1b[Kpair\x1b[m\x1b[K(const pair&) = default;    ///< Copy constructor\n'}
+[3.218527] (rubiks_ros) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.305431] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.305783] (rubiks_ros) StderrLine: {'line': b'/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KIDAstarSolver<T, H>::Node::Node(T, int, int) [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.305949] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:41:22:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.306054] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:84:18:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.306106] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:70:47:\x1b[m\x1b[K   required from here\n'}
+[3.306156] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:21:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.306212] (rubiks_ros) StderrLine: {'line': b'   21 |         Node(T _cube, int _depth, int _estimate) : \x1b[01;35m\x1b[Kcube(_cube)\x1b[m\x1b[K, depth(_depth), estimate(_estimate) {};\n'}
+[3.306276] (rubiks_ros) StderrLine: {'line': b'      |                                                    \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.306340] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.306392] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.306463] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.306523] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.310076] (-) TimerEvent: {}
+[3.389147] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:8\x1b[m\x1b[K:\n'}
+[3.389485] (rubiks_ros) StderrLine: {'line': b'/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kvoid std::push_heap(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>*, std::vector<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>, std::allocator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int> > > >; _Compare = IDAstarSolver<RubiksCubeBitboard, HashBitboard>::compareCube]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.389632] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_queue.h:651:16:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kvoid std::priority_queue<_Tp, _Sequence, _Compare>::push(std::priority_queue<_Tp, _Sequence, _Compare>::value_type&&) [with _Tp = std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>; _Sequence = std::vector<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>, std::allocator<std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int> > >; _Compare = IDAstarSolver<RubiksCubeBitboard, HashBitboard>::compareCube; std::priority_queue<_Tp, _Sequence, _Compare>::value_type = std::pair<IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node, int>]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.389793] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:42:16:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::pair<_BiIter, int> IDAstarSolver<T, H>::IDAstar(int) [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.389906] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:84:18:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<RubiksCube::MOVE> IDAstarSolver<T, H>::solve() [with T = RubiksCubeBitboard; H = HashBitboard]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.390015] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:70:47:\x1b[m\x1b[K   required from here\n'}
+[3.390123] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h:16:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kimplicitly-declared \xe2\x80\x98\x1b[01m\x1b[Kconstexpr RubiksCubeBitboard::RubiksCubeBitboard(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy\x07-Wdeprecated-copy\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.390204] (rubiks_ros) StderrLine: {'line': b'   16 |     struct \x1b[01;35m\x1b[KNode\x1b[m\x1b[K {\n'}
+[3.390254] (rubiks_ros) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.390304] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:7\x1b[m\x1b[K:\n'}
+[3.390353] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp:305:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kbecause \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard\x1b[m\x1b[K\xe2\x80\x99 has user-provided \xe2\x80\x98\x1b[01m\x1b[KRubiksCubeBitboard& RubiksCubeBitboard::operator=(const RubiksCubeBitboard&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.390405] (rubiks_ros) StderrLine: {'line': b'  305 |     RubiksCubeBitboard &\x1b[01;36m\x1b[Koperator\x1b[m\x1b[K=(const RubiksCubeBitboard &r1) {\n'}
+[3.390472] (rubiks_ros) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.390536] (rubiks_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:64\x1b[m\x1b[K,\n'}
+[3.390588] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[3.390638] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[3.390689] (rubiks_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp:1\x1b[m\x1b[K:\n'}
+[3.390739] (rubiks_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:315:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksynthesized method \xe2\x80\x98\x1b[01m\x1b[Kconstexpr IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node::Node(IDAstarSolver<RubiksCubeBitboard, HashBitboard>::Node&&)\x1b[m\x1b[K\xe2\x80\x99 first required here\n'}
+[3.390805] (rubiks_ros) StderrLine: {'line': b'  315 |       constexpr \x1b[01;36m\x1b[Kpair\x1b[m\x1b[K(pair&&) = default;         ///< Move constructor\n'}
+[3.390856] (rubiks_ros) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.410244] (-) TimerEvent: {}
+[3.510712] (-) TimerEvent: {}
+[3.611101] (-) TimerEvent: {}
+[3.711510] (-) TimerEvent: {}
+[3.811917] (-) TimerEvent: {}
+[3.912267] (-) TimerEvent: {}
+[4.012680] (-) TimerEvent: {}
+[4.113062] (-) TimerEvent: {}
+[4.213499] (-) TimerEvent: {}
+[4.313783] (-) TimerEvent: {}
+[4.414067] (-) TimerEvent: {}
+[4.514397] (-) TimerEvent: {}
+[4.614845] (-) TimerEvent: {}
+[4.715337] (-) TimerEvent: {}
+[4.815744] (-) TimerEvent: {}
+[4.916134] (-) TimerEvent: {}
+[5.016523] (-) TimerEvent: {}
+[5.116818] (-) TimerEvent: {}
+[5.217139] (-) TimerEvent: {}
+[5.317550] (-) TimerEvent: {}
+[5.417970] (-) TimerEvent: {}
+[5.518301] (-) TimerEvent: {}
+[5.618753] (-) TimerEvent: {}
+[5.719071] (-) TimerEvent: {}
+[5.819512] (-) TimerEvent: {}
+[5.919886] (-) TimerEvent: {}
+[6.020269] (-) TimerEvent: {}
+[6.120678] (-) TimerEvent: {}
+[6.221071] (-) TimerEvent: {}
+[6.321474] (-) TimerEvent: {}
+[6.421865] (-) TimerEvent: {}
+[6.522178] (-) TimerEvent: {}
+[6.597506] (rubiks_ros) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking CXX executable solver_node\x1b[0m\n'}
+[6.622288] (-) TimerEvent: {}
+[6.722674] (-) TimerEvent: {}
+[6.823205] (-) TimerEvent: {}
+[6.923773] (-) TimerEvent: {}
+[7.014992] (rubiks_ros) StdoutLine: {'line': b'[100%] Built target solver_node\n'}
+[7.023937] (-) TimerEvent: {}
+[7.031714] (rubiks_ros) CommandEnded: {'returncode': 0}
+[7.032837] (rubiks_ros) JobProgress: {'identifier': 'rubiks_ros', 'progress': 'install'}
+[7.043491] (rubiks_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros'], 'cwd': '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(base)'), ('GZ_SIM_RESOURCE_PATH', '/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('LANGUAGE', 'en_IN:en'), ('USER', 'mahin-sanklecha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mahin-sanklecha'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2417'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=144b97096a211b61240b7fb26a43dd82'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/mahin-sanklecha/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mahin-sanklecha'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mahin-sanklecha'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models:/home/mahin-sanklecha/Downloads/pico_ws/src/swift_pico_description/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/mahin-sanklecha/.local/bin:/opt/ros/humble/bin:/home/mahin-sanklecha/miniconda3/bin:/home/mahin-sanklecha/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/MahinSanklecha:@/tmp/.ICE-unix/2417,unix/MahinSanklecha:/tmp/.ICE-unix/2417'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3b061462_cc41_420f_b48d_a65f19c5fdf7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.AB9RR3'), ('GNOME_TERMINAL_SERVICE', ':1.265'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/mahin-sanklecha/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CONDA_DEFAULT_ENV', 'base'), ('_CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/mahin-sanklecha/miniconda3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=144b97096a211b61240b7fb26a43dd82'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/mahin-sanklecha/miniconda3'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.053560] (rubiks_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.054010] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/rosidl_interfaces/rubiks_ros\n'}
+[7.054158] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.054278] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.054497] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/cube_state.h\n'}
+[7.054800] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.054936] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.h\n'}
+[7.055058] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__struct.h\n'}
+[7.055174] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__functions.h\n'}
+[7.055292] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__functions.c\n'}
+[7.055465] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_generator_c__visibility_control.h\n'}
+[7.055720] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.055891] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/solve_cube.h\n'}
+[7.056014] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.056131] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.h\n'}
+[7.056244] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__struct.h\n'}
+[7.056359] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__functions.h\n'}
+[7.056547] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__functions.c\n'}
+[7.056679] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/library_path.sh\n'}
+[7.056799] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/library_path.dsv\n'}
+[7.056914] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_generator_c.so\n'}
+[7.057028] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.057217] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.057337] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[7.057476] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.057653] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_fastrtps_c.h\n'}
+[7.057794] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.057898] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.057980] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_fastrtps_c.h\n'}
+[7.058047] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_fastrtps_c.so\n'}
+[7.058151] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.058205] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.058276] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[7.058329] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.058380] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.hpp\n'}
+[7.058451] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__struct.hpp\n'}
+[7.058513] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__traits.hpp\n'}
+[7.058579] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__builder.hpp\n'}
+[7.058644] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/cube_state.hpp\n'}
+[7.058722] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.058787] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.058884] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__traits.hpp\n'}
+[7.058953] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.hpp\n'}
+[7.059027] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__builder.hpp\n'}
+[7.059088] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__struct.hpp\n'}
+[7.059140] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/solve_cube.hpp\n'}
+[7.059209] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.059273] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.059344] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[7.059398] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.059458] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.059525] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/dds_fastrtps\n'}
+[7.059600] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.059662] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.059746] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.059812] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/dds_fastrtps\n'}
+[7.059876] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_fastrtps_cpp.so\n'}
+[7.059959] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.060027] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.060082] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[7.060133] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.060189] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_introspection_c.h\n'}
+[7.060264] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.c\n'}
+[7.060316] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.060392] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.060453] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_introspection_c.h\n'}
+[7.060516] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.c\n'}
+[7.060588] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_introspection_c.so\n'}
+[7.060691] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_c.so\n'}
+[7.060767] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros\n'}
+[7.060831] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg\n'}
+[7.060897] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail\n'}
+[7.060993] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__type_support.cpp\n'}
+[7.061066] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/msg/detail/cube_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.061141] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv\n'}
+[7.061203] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail\n'}
+[7.061254] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.061304] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/include/rubiks_ros/rubiks_ros/srv/detail/solve_cube__type_support.cpp\n'}
+[7.061355] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_introspection_cpp.so\n'}
+[7.061417] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_typesupport_cpp.so\n'}
+[7.061484] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/pythonpath.sh\n'}
+[7.061540] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/pythonpath.dsv\n'}
+[7.061592] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info\n'}
+[7.061648] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[7.061700] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[7.061750] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[7.061802] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[7.061853] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros\n'}
+[7.061903] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.061959] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/librubiks_ros__rosidl_generator_py.so\n'}
+[7.062009] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[7.062060] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg\n'}
+[7.062111] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/_cube_state.py\n'}
+[7.062161] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/__init__.py\n'}
+[7.062212] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg/_cube_state_s.c\n'}
+[7.062264] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/__init__.py\n'}
+[7.062315] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_c.c\n'}
+[7.062367] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/_rubiks_ros_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[7.062417] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.062483] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv\n'}
+[7.062548] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/_solve_cube_s.c\n'}
+[7.062607] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/__init__.py\n'}
+[7.062659] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv/_solve_cube.py\n'}
+[7.062718] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.090122] (rubiks_ros) StdoutLine: {'line': b"Listing '/home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros'...\n"}
+[7.090388] (rubiks_ros) StdoutLine: {'line': b"Listing '/home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/msg'...\n"}
+[7.090537] (rubiks_ros) StdoutLine: {'line': b"Listing '/home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/srv'...\n"}
+[7.094814] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.095087] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.095404] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/local/lib/python3.10/dist-packages/rubiks_ros/rubiks_ros_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.095722] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/librubiks_ros__rosidl_generator_py.so\n'}
+[7.096023] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/rust_packages/rubiks_ros\n'}
+[7.096166] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust\n'}
+[7.096316] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/build.rs\n'}
+[7.096402] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src\n'}
+[7.096527] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/lib.rs\n'}
+[7.096590] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg.rs\n'}
+[7.096641] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg\n'}
+[7.096693] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/msg/rmw.rs\n'}
+[7.096755] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv.rs\n'}
+[7.096837] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv\n'}
+[7.096888] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/src/srv/rmw.rs\n'}
+[7.096951] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/rust/Cargo.toml\n'}
+[7.097006] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube.idl\n'}
+[7.097057] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/msg/CubeState.idl\n'}
+[7.097109] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube.srv\n'}
+[7.097160] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube_Request.msg\n'}
+[7.097210] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/srv/SolveCube_Response.msg\n'}
+[7.097262] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/msg/CubeState.msg\n'}
+[7.097313] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/rubiks_ros/solver_node\n'}
+[7.100978] (rubiks_ros) StdoutLine: {'line': b'-- Set runtime path of "/home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/lib/rubiks_ros/solver_node" to ""\n'}
+[7.101291] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/package_run_dependencies/rubiks_ros\n'}
+[7.101627] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/parent_prefix_path/rubiks_ros\n'}
+[7.101812] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/ament_prefix_path.sh\n'}
+[7.101931] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/ament_prefix_path.dsv\n'}
+[7.102086] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/path.sh\n'}
+[7.102203] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/environment/path.dsv\n'}
+[7.102318] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.bash\n'}
+[7.102433] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.sh\n'}
+[7.102619] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.zsh\n'}
+[7.102754] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/local_setup.dsv\n'}
+[7.102918] (rubiks_ros) StdoutLine: {'line': b'-- Installing: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/package.dsv\n'}
+[7.103012] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/ament_index/resource_index/packages/rubiks_ros\n'}
+[7.103077] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cExport.cmake\n'}
+[7.103173] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.103239] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.103318] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.103394] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_cppExport.cmake\n'}
+[7.103494] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.103571] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.103646] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.103720] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.103772] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cExport.cmake\n'}
+[7.103823] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.103875] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.103927] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.103978] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cppExport.cmake\n'}
+[7.104031] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_ros__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.104081] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_pyExport.cmake\n'}
+[7.104133] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/export_rubiks_ros__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.104183] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake-extras.cmake\n'}
+[7.104235] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[7.104292] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[7.104346] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.104405] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.104469] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[7.104537] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.104590] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_rosConfig.cmake\n'}
+[7.104640] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/cmake/rubiks_rosConfig-version.cmake\n'}
+[7.104692] (rubiks_ros) StdoutLine: {'line': b'-- Up-to-date: /home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros/share/rubiks_ros/package.xml\n'}
+[7.106951] (rubiks_ros) CommandEnded: {'returncode': 0}
+[7.124344] (-) TimerEvent: {}
+[7.129108] (rubiks_ros) JobEnded: {'identifier': 'rubiks_ros', 'rc': 0}
+[7.130165] (-) EventReactorShutdown: {}

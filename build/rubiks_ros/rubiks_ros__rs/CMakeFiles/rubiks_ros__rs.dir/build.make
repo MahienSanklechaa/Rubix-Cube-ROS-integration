@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros
+CMAKE_SOURCE_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+CMAKE_BINARY_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros
 
 # Utility rule file for rubiks_ros__rs.
 
@@ -90,8 +90,8 @@ rosidl_generator_rs/rubiks_ros/rust/src/lib.rs: rosidl_adapter/rubiks_ros/srv/So
 rosidl_generator_rs/rubiks_ros/rust/src/lib.rs: rosidl_adapter/rubiks_ros/msg/CubeState.idl
 rosidl_generator_rs/rubiks_ros/rust/src/lib.rs: rosidl_adapter/rubiks_ros/srv/SolveCube.idl
 rosidl_generator_rs/rubiks_ros/rust/src/lib.rs: rosidl_adapter/rubiks_ros/msg/CubeState.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Rust code for ROS interfaces"
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs --generator-arguments-file /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_rs__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Rust code for ROS interfaces"
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs --generator-arguments-file /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_rs__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
 rosidl_generator_rs/rubiks_ros/rust/build.rs: rosidl_generator_rs/rubiks_ros/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/rubiks_ros/rust/build.rs
@@ -127,10 +127,10 @@ rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/build: rubiks_ros__rs
 .PHONY : rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/build
 
 rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/clean:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs && $(CMAKE_COMMAND) -P CMakeFiles/rubiks_ros__rs.dir/cmake_clean.cmake
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs && $(CMAKE_COMMAND) -P CMakeFiles/rubiks_ros__rs.dir/cmake_clean.cmake
 .PHONY : rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/clean
 
 rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/depend:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : rubiks_ros__rs/CMakeFiles/rubiks_ros__rs.dir/depend
 

@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DRCUTILS_ENABLE_FAULT_INJECTION -DROS_PACKAGE_NAME=\"rubiks_ros\" -Drubiks_ros__rosidl_typesupport_c__pyext_EXPORTS
 
-C_INCLUDES = -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases -I/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c -I/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_py -I/usr/include/python3.10 -I/opt/ros/humble/include/rmw -isystem /opt/ros/humble/include/rosidl_runtime_c -isystem /opt/ros/humble/include/rosidl_typesupport_c -isystem /opt/ros/humble/include/rosidl_typesupport_interface -isystem /opt/ros/humble/include/rcutils
+C_INCLUDES = -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases -I/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c -I/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_py -I/usr/include/python3.10 -I/opt/ros/humble/include/rmw -isystem /opt/ros/humble/include/rosidl_runtime_c -isystem /opt/ros/humble/include/rosidl_typesupport_c -isystem /opt/ros/humble/include/rosidl_typesupport_interface -isystem /opt/ros/humble/include/rcutils
 
 C_FLAGS = -fPIC -Wall -Wextra
 

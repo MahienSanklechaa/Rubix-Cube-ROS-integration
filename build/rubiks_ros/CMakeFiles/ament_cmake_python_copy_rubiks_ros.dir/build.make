@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros
+CMAKE_SOURCE_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+CMAKE_BINARY_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros
 
 # Utility rule file for ament_cmake_python_copy_rubiks_ros.
 
@@ -67,7 +67,7 @@ include CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/compiler_depend.make
 include CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/progress.make
 
 CMakeFiles/ament_cmake_python_copy_rubiks_ros:
-	/usr/bin/cmake -E copy_directory /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/ament_cmake_python/rubiks_ros/rubiks_ros
+	/usr/bin/cmake -E copy_directory /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/ament_cmake_python/rubiks_ros/rubiks_ros
 
 ament_cmake_python_copy_rubiks_ros: CMakeFiles/ament_cmake_python_copy_rubiks_ros
 ament_cmake_python_copy_rubiks_ros: CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/clean:
 .PHONY : CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/clean
 
 CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/depend:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ament_cmake_python_copy_rubiks_ros.dir/depend
 

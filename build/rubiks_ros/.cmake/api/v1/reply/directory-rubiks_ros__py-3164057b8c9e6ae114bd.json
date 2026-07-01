@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rubiks_ros__py",
+		"source" : "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__py"
+	}
+}

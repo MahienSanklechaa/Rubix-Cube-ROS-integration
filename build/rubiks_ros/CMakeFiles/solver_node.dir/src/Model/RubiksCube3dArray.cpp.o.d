@@ -1,7 +1,7 @@
 CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o: \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp \
  /usr/include/stdc-predef.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/stdc++.h \
  /usr/include/c++/11/cassert \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \

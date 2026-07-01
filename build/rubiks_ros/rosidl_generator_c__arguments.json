@@ -1,10 +1,10 @@
 {
   "package_name": "rubiks_ros",
-  "output_dir": "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros",
+  "output_dir": "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros",
   "template_dir": "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource",
   "idl_tuples": [
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:srv/SolveCube.idl",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:msg/CubeState.idl"
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:srv/SolveCube.idl",
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:msg/CubeState.idl"
   ],
   "target_dependencies": [
     "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c",
@@ -20,7 +20,7 @@
     "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__struct.h.em",
     "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__type_support.h.em",
     "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/srv__type_support.h.em",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/srv/SolveCube.idl",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/msg/CubeState.idl"
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/srv/SolveCube.idl",
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/msg/CubeState.idl"
   ]
 }

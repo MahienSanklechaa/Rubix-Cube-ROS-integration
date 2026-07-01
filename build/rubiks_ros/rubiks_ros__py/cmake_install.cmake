@@ -1,8 +1,8 @@
-# Install script for directory: /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rubiks_ros__py
+# Install script for directory: /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/mahin-sanklecha/rubiks_ws/install/rubiks_ros")
+  set(CMAKE_INSTALL_PREFIX "/home/mahin-sanklecha/Downloads/rubiks_ws/install/rubiks_ros")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

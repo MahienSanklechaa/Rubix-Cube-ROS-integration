@@ -1,10 +1,10 @@
 {
   "package_name": "rubiks_ros",
-  "output_dir": "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros",
+  "output_dir": "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros",
   "template_dir": "/opt/ros/humble/share/rosidl_generator_py/cmake/../resource",
   "idl_tuples": [
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:srv/SolveCube.idl",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:msg/CubeState.idl"
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:srv/SolveCube.idl",
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros:msg/CubeState.idl"
   ],
   "target_dependencies": [
     "/opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py",
@@ -20,7 +20,7 @@
     "/opt/ros/humble/share/rosidl_generator_py/cmake/../resource/_msg.py.em",
     "/opt/ros/humble/share/rosidl_generator_py/cmake/../resource/_srv_pkg_typesupport_entry_point.c.em",
     "/opt/ros/humble/share/rosidl_generator_py/cmake/../resource/_srv.py.em",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/srv/SolveCube.idl",
-    "/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/msg/CubeState.idl"
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/srv/SolveCube.idl",
+    "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_adapter/rubiks_ros/msg/CubeState.idl"
   ]
 }

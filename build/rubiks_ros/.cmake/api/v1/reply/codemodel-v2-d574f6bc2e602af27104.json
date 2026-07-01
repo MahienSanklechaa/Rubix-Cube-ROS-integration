@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e4445b20933e697295e3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "rubiks_ros__py",
+					"jsonFile" : "directory-rubiks_ros__py-3164057b8c9e6ae114bd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "rubiks_ros__rs",
+					"jsonFile" : "directory-rubiks_ros__rs-d4cb9522bf34af071cf1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rubiks_ros__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "rubiks_ros",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rubiks_ros_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rubiks_ros_egg-6c92e31808cb615c9214.json",
+					"name" : "ament_cmake_python_build_rubiks_ros_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rubiks_ros::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rubiks_ros-c94a328b17ccc9e54547.json",
+					"name" : "ament_cmake_python_copy_rubiks_ros",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros-f1088457cd233582d7d1.json",
+					"name" : "rubiks_ros",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__cpp-f5495cf2925c1ecd9894.json",
+					"name" : "rubiks_ros__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rubiks_ros__py::@59611bf3103e8e9fa94c",
+					"jsonFile" : "target-rubiks_ros__py-3bb0741c027334e7afee.json",
+					"name" : "rubiks_ros__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_generator_c-74b72402bd669f6de1ed.json",
+					"name" : "rubiks_ros__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_generator_py-2b0f3fc896a616c8d8cd.json",
+					"name" : "rubiks_ros__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_c-ed228b401d5c77583b96.json",
+					"name" : "rubiks_ros__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_c__pyext-5f2d4b6989f3355fbbd2.json",
+					"name" : "rubiks_ros__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_cpp-27fd41b5672d191d9f99.json",
+					"name" : "rubiks_ros__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_fastrtps_c-07dd11e3b5743dfaffe8.json",
+					"name" : "rubiks_ros__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_fastrtps_c__pyext-f6115360fdb16dabae0b.json",
+					"name" : "rubiks_ros__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_fastrtps_cpp-fb5b20f715c1b4370749.json",
+					"name" : "rubiks_ros__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_introspection_c-8f6bfdebf2f841720624.json",
+					"name" : "rubiks_ros__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_introspection_c__pyext-60e4c3622c83d7057a54.json",
+					"name" : "rubiks_ros__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros__rosidl_typesupport_introspection_cpp-00e9522533a148972f2b.json",
+					"name" : "rubiks_ros__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "rubiks_ros__rs::@beb6172172bb6225d68a",
+					"jsonFile" : "target-rubiks_ros__rs-e9e1d56dbcae99fe18a8.json",
+					"name" : "rubiks_ros__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rubiks_ros_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rubiks_ros_uninstall-2e07b440ddc3cb0103b5.json",
+					"name" : "rubiks_ros_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "solver_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-solver_node-51e9120f2a7de208873e.json",
+					"name" : "solver_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-13c049f4e638b7f3bc83.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros",
+		"source" : "/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

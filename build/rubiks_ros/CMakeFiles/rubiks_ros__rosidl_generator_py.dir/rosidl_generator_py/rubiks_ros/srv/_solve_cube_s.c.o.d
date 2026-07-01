@@ -1,5 +1,5 @@
 CMakeFiles/rubiks_ros__rosidl_generator_py.dir/rosidl_generator_py/rubiks_ros/srv/_solve_cube_s.c.o: \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros/srv/_solve_cube_s.c \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_py/rubiks_ros/srv/_solve_cube_s.c \
  /usr/include/stdc-predef.h /usr/include/python3.10/Python.h \
  /usr/include/python3.10/patchlevel.h /usr/include/python3.10/pyconfig.h \
  /usr/include/x86_64-linux-gnu/python3.10/pyconfig.h \
@@ -207,10 +207,10 @@ CMakeFiles/rubiks_ros__rosidl_generator_py.dir/rosidl_generator_py/rubiks_ros/sr
  /usr/include/python3.10/numpy/_neighborhood_iterator_imp.h \
  /usr/include/python3.10/numpy/__multiarray_api.h \
  /opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/srv/detail/solve_cube__struct.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/srv/detail/solve_cube__struct.h \
  /opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
  /opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/srv/detail/solve_cube__functions.h \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/msg/rosidl_generator_c__visibility_control.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/srv/detail/solve_cube__functions.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c/rubiks_ros/msg/rosidl_generator_c__visibility_control.h \
  /opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/string_functions.h \
  /opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence_functions.h

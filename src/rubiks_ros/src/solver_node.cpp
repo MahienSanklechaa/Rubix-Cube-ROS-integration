@@ -26,15 +26,13 @@ private:
     
     RubiksCubeBitboard cube_; 
     std::queue<std::string> move_queue_;
-    int idle_ticks_; // Used to track how long the cube has been sitting solved
-
+    int idle_ticks_;
 public:
     RubiksSolverNode() : Node("rubiks_solver_node"), idle_ticks_(0)
     {
-        // Seed the random number generator so it is different every time you launch
         srand(time(0));
 
-        db_path = "/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Databases/cornerDepth5V1.txt";
+        db_path = "/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Databases/cornerDepth5V1.txt";
 
         RCLCPP_INFO(this->get_logger(), "Initializing IDA* Solver and loading Pattern Databases...");
 
@@ -46,12 +44,10 @@ public:
         cube_pub_ = this->create_publisher<rubiks_ros::msg::CubeState>("/cube_state_str", 10);
         marker_pub_ = this->create_publisher<visualization_msgs::msg::MarkerArray>("/cube_markers", 10);
         
-        // Timer set to 500ms
         timer_ = this->create_wall_timer(500ms, std::bind(&RubiksSolverNode::timer_callback, this));
 
         RCLCPP_INFO(this->get_logger(), "Rubik's Solver Node is Ready! Starting Autonomous Demo Mode.");
         
-        // Trigger the very first random scramble immediately on boot!
         trigger_random_solve(rand() % 8 + 5); // Picks a random number of scrambles between 5 and 12
     }
 
@@ -59,26 +55,22 @@ private:
     void trigger_random_solve(int num_shuffles) {
         RubiksCubeBitboard temp_cube;
         while(!move_queue_.empty()) move_queue_.pop();
-        cube_ = RubiksCubeBitboard(); // Reset visual cube to solved state
-
-        // 1. Generate the Scramble
+        cube_ = RubiksCubeBitboard(); 
         auto shuffleMoves = temp_cube.randomShuffleCube(num_shuffles);
         std::string scramble_str = "";
         for (auto move : shuffleMoves) {
             std::string m = temp_cube.getMove(move);
             scramble_str += m + " ";
-            move_queue_.push(m); // Queue scramble move for animation
+            move_queue_.push(m); 
         }
         RCLCPP_INFO(this->get_logger(), "Auto-Scrambling %d moves: %s", num_shuffles, scramble_str.c_str());
 
-        // 2. Solve the background cube
         auto start_time = std::chrono::high_resolution_clock::now();
         IDAstarSolver<RubiksCubeBitboard, HashBitboard> idaStarSolver(temp_cube, db_path);
         auto solve_moves = idaStarSolver.solve();
         auto end_time = std::chrono::high_resolution_clock::now();
         std::chrono::duration<double, std::milli> duration = end_time - start_time;
 
-        // 3. Queue the solution moves for animation!
         for (auto move : solve_moves) {
             move_queue_.push(temp_cube.getMove(move));
         }
@@ -87,16 +79,15 @@ private:
 
     void timer_callback() {
         if (!move_queue_.empty()) {
-            idle_ticks_ = 0; // Keep the idle timer at 0 while animating
+            idle_ticks_ = 0;
             std::string move = move_queue_.front();
             move_queue_.pop();
             applyMove(cube_, move);
         } else {
-            // If the queue is empty, the cube is solved. We wait for 3 seconds (6 ticks of 500ms)
             idle_ticks_++;
             if (idle_ticks_ > 6) {
                 RCLCPP_INFO(this->get_logger(), "--- Starting Next Demo ---");
-                int random_shuffles = rand() % 8 + 5; // Randomize between 5 and 12 moves
+                int random_shuffles = rand() % 8 + 5; 
                 trigger_random_solve(random_shuffles);
             }
         }

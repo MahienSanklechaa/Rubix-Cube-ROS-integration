@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros
+CMAKE_SOURCE_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+CMAKE_BINARY_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros
 
 # Utility rule file for rubiks_ros_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/rubiks_ros_uninstall.dir/compiler_depend.make
 include CMakeFiles/rubiks_ros_uninstall.dir/progress.make
 
 CMakeFiles/rubiks_ros_uninstall:
-	/usr/bin/cmake -P /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 rubiks_ros_uninstall: CMakeFiles/rubiks_ros_uninstall
 rubiks_ros_uninstall: CMakeFiles/rubiks_ros_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/rubiks_ros_uninstall.dir/clean:
 .PHONY : CMakeFiles/rubiks_ros_uninstall.dir/clean
 
 CMakeFiles/rubiks_ros_uninstall.dir/depend:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles/rubiks_ros_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles/rubiks_ros_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/rubiks_ros_uninstall.dir/depend
 

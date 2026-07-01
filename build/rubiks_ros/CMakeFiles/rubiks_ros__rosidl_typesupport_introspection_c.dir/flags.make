@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DRCUTILS_ENABLE_FAULT_INJECTION -DROSIDL_TYPESUPPORT_INTROSPECTION_C_BUILDING_DLL_rubiks_ros -DROS_PACKAGE_NAME=\"rubiks_ros\"
 
-C_INCLUDES = -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver -I/home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases -I/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_typesupport_introspection_c -I/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_c -isystem /opt/ros/humble/include/rosidl_runtime_c -isystem /opt/ros/humble/include/rcutils -isystem /opt/ros/humble/include/rosidl_typesupport_interface -isystem /opt/ros/humble/include/rosidl_typesupport_introspection_c
+C_INCLUDES = -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver -I/home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases -I/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_typesupport_introspection_c -I/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_c -isystem /opt/ros/humble/include/rosidl_runtime_c -isystem /opt/ros/humble/include/rcutils -isystem /opt/ros/humble/include/rosidl_typesupport_interface -isystem /opt/ros/humble/include/rosidl_typesupport_introspection_c
 
 C_FLAGS = -fPIC -Wall -std=gnu11
 

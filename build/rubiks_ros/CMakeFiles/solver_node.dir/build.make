@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros
+CMAKE_SOURCE_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+CMAKE_BINARY_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros
 
 # Include any dependencies generated for this target.
 include CMakeFiles/solver_node.dir/depend.make
@@ -70,130 +70,130 @@ include CMakeFiles/solver_node.dir/progress.make
 include CMakeFiles/solver_node.dir/flags.make
 
 CMakeFiles/solver_node.dir/src/solver_node.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/solver_node.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp
+CMakeFiles/solver_node.dir/src/solver_node.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp
 CMakeFiles/solver_node.dir/src/solver_node.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/solver_node.cpp.o -MF CMakeFiles/solver_node.dir/src/solver_node.cpp.o.d -o CMakeFiles/solver_node.dir/src/solver_node.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/solver_node.cpp.o -MF CMakeFiles/solver_node.dir/src/solver_node.cpp.o.d -o CMakeFiles/solver_node.dir/src/solver_node.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp
 
 CMakeFiles/solver_node.dir/src/solver_node.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/solver_node.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp > CMakeFiles/solver_node.dir/src/solver_node.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp > CMakeFiles/solver_node.dir/src/solver_node.cpp.i
 
 CMakeFiles/solver_node.dir/src/solver_node.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/solver_node.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp -o CMakeFiles/solver_node.dir/src/solver_node.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp -o CMakeFiles/solver_node.dir/src/solver_node.cpp.s
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp
+CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp
 CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.i
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube.cpp.s
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp
+CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp
 CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.i
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube1dArray.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube1dArray.cpp.s
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp
+CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp
 CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o -MF CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp > CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.i
 
 CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube3dArray.cpp -o CMakeFiles/solver_node.dir/src/Model/RubiksCube3dArray.cpp.s
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp
+CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp
 CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.i
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/NibbleArray.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/NibbleArray.cpp.s
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp
+CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp
 CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.i
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/PatternDatabase.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/PatternDatabase.cpp.s
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp
+CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.i
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerPatternDatabase.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerPatternDatabase.cpp.s
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp
+CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.i
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/CornerDBMaker.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/CornerDBMaker.cpp.s
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o: CMakeFiles/solver_node.dir/flags.make
-CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o: /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp
+CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o: /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp
 CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o: CMakeFiles/solver_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o -c /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o -MF CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o.d -o CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.o -c /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp > CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.i
 
 CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/PatternDatabases/pdb_math.cpp -o CMakeFiles/solver_node.dir/src/PatternDatabases/pdb_math.cpp.s
 
 # Object files for target solver_node
 solver_node_OBJECTS = \
@@ -308,7 +308,7 @@ solver_node: /opt/ros/humble/lib/librcpputils.so
 solver_node: /opt/ros/humble/lib/librosidl_runtime_c.so
 solver_node: /opt/ros/humble/lib/librcutils.so
 solver_node: CMakeFiles/solver_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable solver_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable solver_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/solver_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -320,6 +320,6 @@ CMakeFiles/solver_node.dir/clean:
 .PHONY : CMakeFiles/solver_node.dir/clean
 
 CMakeFiles/solver_node.dir/depend:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles/solver_node.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles/solver_node.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/solver_node.dir/depend
 

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros
+CMAKE_SOURCE_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros
+CMAKE_BINARY_DIR = /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros
 
 # Utility rule file for rubiks_ros__cpp.
 
@@ -95,8 +95,8 @@ rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp: /opt/ros/humble/share/rosidl
 rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp: /opt/ros/humble/share/rosidl_generator_cpp/resource/srv__traits.hpp.em
 rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp: rosidl_adapter/rubiks_ros/srv/SolveCube.idl
 rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp: rosidl_adapter/rubiks_ros/msg/CubeState.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
-	/usr/bin/python3 /opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp__arguments.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
+	/usr/bin/python3 /opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp__arguments.json
 
 rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__builder.hpp: rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__builder.hpp
@@ -148,6 +148,6 @@ CMakeFiles/rubiks_ros__cpp.dir/clean:
 .PHONY : CMakeFiles/rubiks_ros__cpp.dir/clean
 
 CMakeFiles/rubiks_ros__cpp.dir/depend:
-	cd /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/CMakeFiles/rubiks_ros__cpp.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/CMakeFiles/rubiks_ros__cpp.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/rubiks_ros__cpp.dir/depend
 

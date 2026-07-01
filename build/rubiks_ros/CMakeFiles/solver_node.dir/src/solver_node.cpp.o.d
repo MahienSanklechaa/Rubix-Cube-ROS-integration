@@ -1,5 +1,5 @@
 CMakeFiles/solver_node.dir/src/solver_node.cpp.o: \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/solver_node.cpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/solver_node.cpp \
  /usr/include/stdc-predef.h \
  /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp \
  /usr/include/c++/11/csignal \
@@ -619,17 +619,17 @@ CMakeFiles/solver_node.dir/src/solver_node.cpp.o: \
  /opt/ros/humble/include/rclcpp/rclcpp/wait_set_policies/thread_safe_synchronization.hpp \
  /opt/ros/humble/include/rclcpp/rclcpp/wait_set_policies/detail/write_preferring_read_write_lock.hpp \
  /opt/ros/humble/include/rclcpp/rclcpp/wait_set_template.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__struct.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__builder.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__traits.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__type_support.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/rosidl_generator_cpp__visibility_control.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/cube_state.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__struct.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__builder.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__traits.hpp \
- /home/mahin-sanklecha/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__type_support.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/solve_cube.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__struct.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__builder.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__traits.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/srv/detail/solve_cube__type_support.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/cube_state.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__struct.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__builder.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__traits.hpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/build/rubiks_ros/rosidl_generator_cpp/rubiks_ros/msg/detail/cube_state__type_support.hpp \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp \
@@ -659,8 +659,8 @@ CMakeFiles/solver_node.dir/src/solver_node.cpp.o: \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker.hpp \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__builder.hpp \
  /opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__type_support.hpp \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCubeBitboard.cpp \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Model/RubiksCube.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/stdc++.h \
  /usr/include/c++/11/cfloat \
  /usr/lib/gcc/x86_64-linux-gnu/11/include/float.h \
@@ -720,11 +720,11 @@ CMakeFiles/solver_node.dir/src/solver_node.cpp.o: \
  /usr/include/c++/11/bits/fs_dir.h /usr/include/c++/11/bits/fs_ops.h \
  /usr/include/c++/11/memory_resource \
  /usr/include/c++/11/bits/uses_allocator_args.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../Model/RubiksCube.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/CornerPatternDatabase.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/../Model/RubiksCube.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/PatternDatabase.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/NibbleArray.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/PermutationIndexer.h \
- /home/mahin-sanklecha/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/pdb_math.h
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/IDAstarSolver.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../Model/RubiksCube.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/CornerPatternDatabase.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/../Model/RubiksCube.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/PatternDatabase.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/NibbleArray.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/PermutationIndexer.h \
+ /home/mahin-sanklecha/Downloads/rubiks_ws/src/rubiks_ros/src/Solver/../PatternDatabases/pdb_math.h
